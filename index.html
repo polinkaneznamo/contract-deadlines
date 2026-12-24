@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сроки | Контроль договоров</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f5f5;color:#172f39;margin:4%;font:16px Arial}main{max-width:1180px;margin:auto}header,form,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}small{color:#17665e;font-weight:bold;letter-spacing:2px}h1{margin:8px 0 16px;font-size:34px}
+input,button{padding:10px;border:1px solid #c5d5d7;background:white;color:inherit;font:inherit;border-radius:7px;min-width:0}button{cursor:pointer}button:hover,button.active,form button{background:#10655c;color:white}nav{margin:18px 0}nav b{margin-left:10px}
+section,form{overflow:auto;background:white;border-radius:12px}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:14px 12px;border-bottom:1px solid #edf1f0}th{font-size:14px;color:#52666e;background:#e1ecec}td button{font-size:14px;padding:7px 10px}span{padding:6px 9px;border-radius:6px;background:#eaf1fa;color:#234c84;font-size:14px;font-weight:bold}
+[data-s="Просрочено"]{color:#9e3423;background:#ffe6df}[data-s="Сегодня"]{background:#fff0d3;color:#87550a}[data-s="Исполнено"]{background:#ddf2eb;color:#006655}
+form{padding:18px;margin-top:22px}form input{flex:1 1 125px}form input[name=task]{flex:2 1 180px}strong{width:100%}p{color:#49646c;font-size:14px}
+</style>
+<main><header><div><small>СРОКИ / ДОГОВОРЫ</small><h1>Реестр обязательств</h1></div>
+<label>Контрольная дата <input type="date" id="day" required></label></header>
+<nav></nav><section><table><thead><tr><th>Договор<th>Обязательство<th>Ответственный<th>Срок<th>Состояние<th>Действие</tr></thead><tbody></tbody></table></section>
+<form><strong>Новое обязательство</strong><input name="number" placeholder="Договор" required maxlength="18">
+<input name="task" placeholder="Что сделать" required maxlength="90"><input name="owner" placeholder="Ответственный" required maxlength="35"><input type="date" name="due" required aria-label="Срок"><button>Добавить</button></form>
+<p>Данные хранятся в этом браузере. Контрольная дата меняет расчёт сроков. Отметки об исполнении сохраняются.</p></main>
+<script src="rules.js"></script><script src="app.js"></script></html>
